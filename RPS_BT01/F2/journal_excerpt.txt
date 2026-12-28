@@ -1,0 +1,8 @@
+# journal_excerpt.txt  --  RPS-BT01  /  run F2
+# Generator: MetaTrader Assistant, 2026.12.28
+# Source: terminal Tester journal (Tester\logs\20261228.log) - start / history-quality /
+#         tick-model / deposit / final-balance lines of this run, plus tester config echo.
+# ----------------------------------------------------------------------------
+# STATUS: SKIP - no run executed.
+# Reason: MetaTrader 5 Strategy Tester exposes only the current variable spread;
+#         the tester .ini has no fixed-spread key and InpMaxSpreadPoints is frozen by BASE.

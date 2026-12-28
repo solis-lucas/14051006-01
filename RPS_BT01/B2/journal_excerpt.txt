@@ -1,0 +1,27 @@
+# journal_excerpt.txt  --  RPS-BT01  /  run B2
+# Generator: MetaTrader Assistant, 2026.12.28
+# Source: terminal Tester journal (Tester\logs\20261228.log) - start / history-quality /
+#         tick-model / deposit / final-balance lines of this run, plus tester config echo.
+# ----------------------------------------------------------------------------
+IR | 0 | 09:10:22.002 | Tester | EURUSD,M15 (Alpari-MT5-Demo): testing of Experts\PRS\01-20261228-14051007-EX-RPS-TrendPullback-v01.ex5 from 2026.04.01 00:00 to 2026.06.30 00:00
+QQ | 0 | 09:10:22.062 | Tester | quality of analyzed history is 100%
+MO | 0 | 09:10:22.165 | Core 1 | initial deposit 2000.00 USD, leverage 1:100
+RS | 0 | 09:10:22.165 | Core 1 | EURUSD,M15 (Alpari-MT5-Demo): 1 minutes OHLC ticks generating
+# ----------------------------------------------------------------------------
+# Tester settings echo (RPS-BT01-B2.ini):
+#   [Tester]
+#   Expert=PRS\01-20261228-14051007-EX-RPS-TrendPullback-v01.ex5
+#   Optimization=0
+#   Model=1
+#   OptimizationCriterion=0
+#   Symbol=EURUSD
+#   Period=M15
+#   FromDate=2026.04.01
+#   ToDate=2026.06.30
+#   Deposit=2000.00
+#   Currency=USD
+#   Leverage=100
+#   ProfitInPips=0
+#   ExecutionMode=0
+#   Visual=0
+#   ForwardMode=0
