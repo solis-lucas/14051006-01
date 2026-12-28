@@ -1,0 +1,70 @@
+<html dir="rtl" lang="fa"><head><meta charset="utf-8"><title>گزارش آزمون B - HMM روشن</title><style>
+body{font-family:Tahoma,Arial,sans-serif;background:#f7f7f9;color:#1d1d1f;margin:0;padding:24px;direction:rtl}
+h1{font-size:22px;margin:0 0 4px 0}
+h2{font-size:17px;margin:26px 0 8px 0;border-right:4px solid #2f6feb;padding-right:8px}
+.sub{color:#666;font-size:13px;margin-bottom:18px}
+table{border-collapse:collapse;width:100%;background:#fff;font-size:13px;margin-bottom:10px;box-shadow:0 0 0 1px #dcdce0}
+th,td{border:1px solid #dcdce0;padding:6px 8px;text-align:center}
+th{background:#eef2fb}
+td.l,th.l{text-align:right}
+.bad{color:#b3261e;font-weight:bold}
+.good{color:#1b7f3a;font-weight:bold}
+code{background:#f0f0f4;padding:1px 4px;border-radius:3px;font-family:Consolas,monospace;direction:ltr;display:inline-block}
+.note{background:#fff8e1;border:1px solid #f0d98a;padding:10px 12px;font-size:13px;border-radius:4px}
+</style></head><body>
+<h1>گزارش آزمون B - HMM روشن</h1>
+<div class="sub">آزمون B - فیلتر HMM روشن - <code>InpUseHmmFilter=true</code> - XAUUSD M30 - 2023.01.01 تا 2026.11.30 - سپرده 1000 USD - run_id <code>7723705225119269928</code></div>
+<h2>۱. نتیجه کلی</h2><table>
+<tr><th>شاخص</th><th>مقدار</th></tr>
+<tr><td>سود خالص (USD)</td><td>-23.57</td></tr>
+<tr><td>سود ناخالص</td><td>+142.59</td></tr>
+<tr><td>زیان ناخالص</td><td>+166.16</td></tr>
+<tr><td>Profit Factor</td><td>0.8581</td></tr>
+<tr><td>Expected Payoff</td><td>-0.2900</td></tr>
+<tr><td>Recovery Factor</td><td>-0.6870</td></tr>
+<tr><td>Sharpe Ratio</td><td>-2.8952</td></tr>
+<tr><td>تعداد معاملات</td><td>82</td></tr>
+<tr><td>معاملات سودده</td><td>40 (48.8%)</td></tr>
+<tr><td>معاملات زیان‌ده</td><td>42 (51.2%)</td></tr>
+<tr><td>معاملات خرید</td><td>10 (برنده 5)</td></tr>
+<tr><td>معاملات فروش</td><td>72 (برنده 35)</td></tr>
+<tr><td>حداکثر افت سرمایه - بالانس (USD)</td><td>30.28</td></tr>
+<tr><td>حداکثر افت سرمایه - بالانس (%)</td><td>3.02</td></tr>
+<tr><td>حداکثر افت سرمایه - اکوییتی (USD)</td><td>34.31</td></tr>
+<tr><td>حداکثر افت سرمایه - اکوییتی (%)</td><td>3.42</td></tr>
+<tr><td>کمینه بالانس</td><td>969.75</td></tr>
+<tr><td>مجموع کمیسیون</td><td>0.00</td></tr>
+<tr><td>هزینه اسپرد برآوردی</td><td>13.46</td></tr>
+<tr><td>میانگین سود معامله</td><td>3.56</td></tr>
+<tr><td>میانگین زیان معامله</td><td>-3.96</td></tr>
+<tr><td>بیشترین سود یک معامله</td><td>7.44</td></tr>
+<tr><td>بیشترین زیان یک معامله</td><td>4.86</td></tr>
+<tr><td>بیشترین رشته سود</td><td>3 (+15.71)</td></tr>
+<tr><td>بیشترین رشته زیان</td><td>4 (+17.00)</td></tr>
+<tr><td>دیل‌ها</td><td>164</td></tr>
+<tr><td>بازه واقعی معاملات</td><td>2023.02.08 06:00:00 تا 2024.02.28 13:05:40</td></tr>
+</table>
+<h2>۲. تفکیک خرید و فروش</h2><table>
+<tr><th>جهت</th><th>تعداد</th><th>سود خالص</th><th>برنده</th><th>سود ناخالص</th><th>زیان ناخالص</th></tr>
+<tr><td>خرید</td><td>10</td><td>-8.52</td><td>5</td><td>+10.70</td><td>-19.22</td></tr>
+<tr><td>فروش</td><td>72</td><td>-15.05</td><td>35</td><td>+131.89</td><td>-146.94</td></tr>
+</table>
+<h2>۳. تفکیک سالانه</h2><table>
+<tr><th>سال</th><th>تعداد</th><th>سود خالص</th><th>برنده</th><th>سود ناخالص</th><th>زیان ناخالص</th><th>PF</th></tr>
+<tr><td>2023</td><td>78</td><td>-11.15</td><td>40</td><td>+142.59</td><td>-153.74</td><td>0.927</td></tr>
+<tr><td>2024</td><td>4</td><td>-12.42</td><td>0</td><td>+0.00</td><td>-12.42</td><td>0.000</td></tr>
+</table>
+<h2>۴. تفکیک نوع خروج</h2><table>
+<tr><th>نوع خروج</th><th>تعداد</th><th>سود خالص</th></tr>
+<tr><td>?</td><td>6</td><td>-0.09</td></tr>
+<tr><td>sl</td><td>58</td><td>-128.70</td></tr>
+<tr><td>tp</td><td>18</td><td>+105.22</td></tr>
+</table>
+<h2>۵. مقدار HMM در زمان ورود</h2><table>
+<tr><th>Bias در ورود</th><th>تعداد معامله</th></tr>
+<tr><td>0 نزولی</td><td>70</td></tr>
+<tr><td>1 صعودی</td><td>10</td></tr>
+<tr><td>3 نامشخص</td><td>2</td></tr>
+</table>
+<div class="note">در این آزمون ورود فقط وقتی مجاز است که کد Bias اندیکاتور HMM با جهت معامله بخواند و اطمینان از ۷۰ کمتر نباشد. ۹۳ درصد سیگنال‌های خام توسط همین فیلتر حذف شده‌اند.</div>
+</body></html>
