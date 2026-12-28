@@ -1,3 +1,0 @@
-LL	0	09:11:39.572	Tester	EURUSD,M15 (Alpari-MT5-Demo): testing of Experts\PRS\01-20261228-14051007-EX-RPS-TrendPullback-v01.ex5 from 2026.01.01 00:00 to 2026.12.27 00:00
-OG	0	09:11:39.629	Tester	quality of analyzed history is 100%
-QI	0	09:11:40.102	Core 1	initial deposit 2000.00 USD, leverage 1:100
