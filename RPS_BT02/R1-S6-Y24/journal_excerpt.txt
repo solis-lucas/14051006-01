@@ -1,0 +1,2 @@
+RN	0	12:54:49.773	Core 1	EURUSD,M15: testing of Experts\PRS\01-20261228-14051007-EX-RPS-TrendPullback-v01.ex5 from 2024.01.01 00:00 to 2024.12.31 00:00 started with inputs:
+CE	0	12:54:49.773	Core 1	EURUSD,M15: total time from login to stop testing 0:00:03.540 (including 0:00:00.079 for history data synchronization)
